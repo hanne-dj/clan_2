@@ -19,6 +19,10 @@ Na deze oefening kan je:
 
 Werk de klassen uit in de package `domein`, in deze volgorde. De klasse `Gebouw` is al gegeven: `ontvangSchade` trekt de schade af van de levenspunten (nooit onder 0) en `isGrondstofgebouw` geeft aan of het gebouw grondstoffen bevat, zoals een goudmijn.
 
+### DCD diagram
+
+![dcd.png](dcd.png)
+
 ### Stap 1: Troep
 
 - Attribuut `niveau` (int): een troep heeft een niveau van 1 tot en met 10. Controleer dit in een `public final` setter en gooi anders een `IllegalArgumentException`.
